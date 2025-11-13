@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pro Tipsters — Aviator Signals (07:00)</title>
+<link rel="icon" href="https://i.ibb.co/zWYz10vX/Chat-GPT-Image-Nov-12-2025-01-53-41-PM.png">
+<style>
+  :root{
+    --red:#ff3131; --black:#0b0b0b; --gray:#222; --white:#fff; --neon:#00ff66;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Poppins,Arial,sans-serif;background:linear-gradient(180deg,#070707,#0e0e0e);color:var(--white);-webkit-font-smoothing:antialiased}
+  header{padding:18px 20px;text-align:center;position:relative;overflow:hidden}
+  .logo{display:block;margin:0 auto 6px auto; width:140px; filter:drop-shadow(0 4px 8px rgba(255,0,0,.15))}
+  h1{color:var(--red);margin:6px 0;font-size:20px}
+  .sub{color:#ddd;margin:0;font-size:13px}
+
+  /* plane */
+  .plane{position:absolute;right:-20%;top:6%;font-size:46px; transform:rotate(16deg); color:var(--red); opacity:.9; animation:fly 16s linear infinite}
+  @keyframes fly{0%{right:-30%;top:70%} 50%{right:40%;top:20%} 100%{right:120%;top:-20%}}
+
+  main{max-width:900px;margin:18px auto;padding:18px}
+  .card{background:linear-gradient(180deg,#0f0f0f,#1a1a1a);border-radius:12px;padding:16px;border:1px solid rgba(255,49,49,.06);box-shadow:0 6px 20px rgba(0,0,0,.6)}
+  .center{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+
+  /* password panel */
+  .gate{max-width:720px;margin:8px auto 16px auto;padding:18px;border-radius:10px;border:1px solid rgba(255,49,49,.08);background:rgba(255,255,255,.02)}
+  input[type="password"]{padding:12px 14px;border-radius:10px;border:1px solid #333;background:#070707;color:var(--white);outline:none;min-width:220px}
+  button{cursor:pointer;border:0;padding:12px 18px;border-radius:999px;background:var(--red);color:var(--white);font-weight:600}
+  .muted{color:#aaa;font-size:13px}
+
+  /* user counter neon */
+  .counter{font-weight:700;color:var(--neon);font-size:18px;padding:8px 12px;border-radius:8px;background:rgba(0,255,102,.04);display:inline-block;box-shadow:0 6px 18px rgba(0,255,102,.04);}
+
+  /* dropdown */
+  select{padding:10px;border-radius:8px;border:1px solid #333;background:#0b0b0b;color:var(--white)}
+
+  /* signals grid */
+  .signals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+  .sig{background:linear-gradient(180deg,#121212,#1b1b1b);padding:14px;border-radius:10px;border-left:4px solid var(--red);box-shadow:0 8px 24px rgba(0,0,0,.6)}
+  .sig h3{margin:0;color:var(--red);font-size:16px}
+  .sig p{margin:6px 0;color:#ddd;font-size:14px}
+  .confidence{font-weight:700;color:#ffd966;margin-top:6px;font-size:13px}
+
+  /* multiplier animation */
+  .mult-wrap{margin:12px auto;padding:14px;border-radius:10px;background:linear-gradient(90deg,#080808,#151515);display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .mult{font-weight:800;font-size:30px;color:var(--white)}
+  .mult small{display:block;color:#bbb;font-size:12px}
+
+  /* popups */
+  .popup{position:fixed;left:20px;bottom:20px;background:rgba(17,17,17,.95);border:1px solid var(--red);padding:12px 14px;border-radius:10px;color:#fff;display:none;z-index:40;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+
+  /* locked overlay */
+  .overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;z-index:90;align-items:center;justify-content:center;color:#fff}
+  .overlay .box{background:#111;padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,.06);text-align:center;max-width:420px}
+
+  /* small */
+  footer{padding:12px;text-align:center;color:#aaa;font-size:13px;margin-top:14px}
+  @media(max-width:520px){.mult{font-size:22px}.logo{width:120px}}
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="https://i.ibb.co/zWYz10vX/Chat-GPT-Image-Nov-12-2025-01-53-41-PM.png" alt="Pro Tipsters">
+  <h1>Pro Tipsters — Aviator Bot (07:00 Session)</h1>
+  <p class="sub">Password required • Signals published 6 minutes before entry • Session length 5 minutes</p>
+  <div class="plane">✈️</div>
+</header>
+
+<main>
+  <div class="card gate" id="gate">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <div style="margin-bottom:8px"><span class="muted">Users online</span> <span class="counter" id="userCounter">100</span></div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <select id="platformSelect" aria-label="Platform">
+            <option>SportPesa Aviator</option>
+            <option>Betika Aviator</option>
+            <option>Pepeta Aviator</option>
+            <option>Shabiki Aviator</option>
+          </select>
+          <span class="muted">Session:</span>
+          <strong style="color:var(--red);margin-left:6px">07:00 AM</strong>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <input id="passInput" type="password" placeholder="Enter access code" />
+        <button id="unlockBtn">Unlock</button>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:12px">After entering correct code, click <strong>Get Signals</strong> to reveal all cash-out multipliers. Link will be locked after session ends.</p>
+  </div>
+
+  <!-- main panel (hidden until unlocked) -->
+  <div id="panel" class="card" style="display:none">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <div class="mult-wrap">
+          <div>
+            <div class="muted">Live multiplier</div>
+            <div class="mult" id="multiplier">1.00×</div>
+            <small id="multNote">Looping demo multiplier</small>
+          </div>
+          <div style="text-align:right">
+            <div class="muted">Session expires in</div>
+            <div style="font-weight:800;color:var(--red);font-size:20px" id="timer">05:00</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <button id="getSignalsBtn">Get Signals</button>
+        <button id="shareBtn" style="background:#262626">Share</button>
+      </div>
+    </div>
+
+    <!-- signals area -->
+    <div id="signalsArea" style="display:none">
+      <h3 style="color:var(--red);margin-top:14px">Cash-out Signals (07:00 session)</h3>
+      <div class="signals" id="signalsGrid">
+        <!-- signal cards inserted by JS -->
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="popup" id="popup"></div>
+
+<div class="overlay" id="overlay">
+  <div class="box">
+    <h2 style="color:var(--red)">Session Locked</h2>
+    <p style="color:#ddd">07:00 AM round closed. This link will not be active for the next round unless re-issued.</p>
+    <p style="font-size:13px;color:#bbb;margin-top:8px">Contact admin for access.</p>
+  </div>
+</div>
+
+<footer>
+  <div style="max-width:900px;margin:auto;text-align:left">
+    <h4 style="color:var(--red);margin:6px 0">How to use</h4>
+    <ol style="color:#ddd">
+      <li>Enter access code (provided after payment) and click Unlock.</li>
+      <li>Click <strong>Get Signals</strong> — all 8 cash-out multipliers will appear.</li>
+      <li>Use these multipliers at the 07:00 AM round to know when to cash out.</li>
+      <li>The page will lock automatically after 5 minutes. Password will be changed manually for the next round.</li>
+    </ol>
+    <h4 style="color:var(--red);margin:6px 0">Account Management</h4>
+    <p style="color:#ddd">Load Ksh 1,000 and we manage your account. We take 20% of net winnings. Written agreement required.</p>
+    <p style="color:#bbb;font-size:12px;margin-top:8px">18+ only. Betting involves risk — do not stake more than you can afford to lose. Past results do not guarantee future wins.</p>
+    <p style="color:#777;font-size:12px;margin-top:10px">© 2025 Pro Tipsters. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+/* --------------------------
+  CONFIG (edit these before deploy)
+  --------------------------- */
+const ACCESS_PASSWORD = "pro2025"; // change here to change password
+const SESSION_LABEL = "07:00 AM";
+const SESSION_SECONDS = 5 * 60; // 5 minutes
+const START_USER_COUNT = 100;    // user counter starts at 100
+// Default signals (8) — edit these to your current cash-out multipliers
+let SIGNALS = [
+  "1.85× — Cash out",
+  "2.10× — Cash out",
+  "2.45× — Cash out",
+  "3.00× — Cash out",
+  "4.20× — Cash out",
+  "6.00× — Cash out",
+  "9.80× — Cash out",
+  "11.50× — Cash out"
+];
+/* --------------------------
+  DO NOT EDIT BELOW UNLESS YOU KNOW WHAT YOU'RE DOING
+  --------------------------- */
+
+const passInput = document.getElementById('passInput');
+const unlockBtn = document.getElementById('unlockBtn');
+const gate = document.getElementById('gate');
+const panel = document.getElementById('panel');
+const getSignalsBtn = document.getElementById('getSignalsBtn');
+const signalsArea = document.getElementById('signalsArea');
+const signalsGrid = document.getElementById('signalsGrid');
+const timerEl = document.getElementById('timer');
+const popup = document.getElementById('popup');
+const overlay = document.getElementById('overlay');
+const userCounterEl = document.getElementById('userCounter');
+const multiplierEl = document.getElementById('multiplier');
+const multNote = document.getElementById('multNote');
+const shareBtn = document.getElementById('shareBtn');
+const platformSelect = document.getElementById('platformSelect');
+
+let userCount = START_USER_COUNT;
+let sessionActive = false;
+let countdownInterval = null;
+let multInterval = null;
+let popupInterval = null;
+
+// Format seconds to MM:SS
+function fmt(s){const m=Math.floor(s/60), sec=s%60;return String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0')}
+
+// Increment user counter slowly
+function startUserCounter(){
+  userCounterEl.textContent = userCount;
+  setInterval(()=>{ userCount += Math.floor(Math.random()*2); userCounterEl.textContent = userCount; }, 2000);
+}
+
+// unlock logic
+unlockBtn.addEventListener('click', ()=>{
+  const v = passInput.value.trim();
+  if(v===ACCESS_PASSWORD){
+    gate.style.display = 'none';
+    panel.style.display = 'block';
+    startUserCounter();
+    showPopup("✅ Access granted. Click Get Signals to reveal cashouts.");
+  } else {
+    showPopup("❌ Incorrect code. Please check with admin.");
+  }
+});
+
+// show popup helper
+function showPopup(msg, t=4000){
+  popup.textContent = msg;
+  popup.style.display='block';
+  popup.style.opacity='1';
+  setTimeout(()=>{popup.style.opacity='0'; setTimeout(()=>popup.style.display='none',400);}, t);
+}
+
+// build signals UI
+function buildSignals(){
+  signalsGrid.innerHTML = '';
+  SIGNALS.forEach((s,i)=>{
+    const d = document.createElement('div'); d.className='sig';
+    d.innerHTML = `<h3>Signal ${i+1}</h3><p>${s}</p><div class="confidence">Confidence: High</div>`;
+    signalsGrid.appendChild(d);
+  });
+}
+
+// reveal signals when user clicks
+getSignalsBtn.addEventListener('click', ()=>{
+  if(sessionActive) return;
+  buildSignals();
+  signalsArea.style.display = 'block';
+  sessionActive = true;
+  startCountdown(SESSION_SECONDS);
+  startMultiplierLoop();
+  startPopups();
+  showPopup("🔔 Signals revealed. Good luck!");
+});
+
+// share button opens device share options
+shareBtn.addEventListener('click', ()=>{
+  const url = location.href;
+  if(navigator.share){ navigator.share({title:'Pro Tipsters Signals', text:`Access to ${SESSION_LABEL} signals`, url}); }
+  else { navigator.clipboard.writeText(url).then(()=>showPopup("🔗 Link copied to clipboard")); }
+});
+
+// countdown logic
+function startCountdown(seconds){
+  let s = seconds;
+  timerEl.textContent = fmt(s);
+  countdownInterval = setInterval(()=>{
+    s--;
+    timerEl.textContent = fmt(s);
+    if(s<=0){ clearInterval(countdownInterval); endSession(); }
+  },1000);
+}
+
+// multiplier simulated loop
+const demoMults = ["1.05×","1.20×","1.45×","1.85×","2.10×","2.45×","3.00×","4.20×","6.00×","9.80×","1.00×"];
+let multIndex = 0;
+function startMultiplierLoop(){
+  multiplierEl.textContent = demoMults[multIndex];
+  multIndex = (multIndex+1) % demoMults.length;
+  multInterval = setInterval(()=>{ multiplierEl.textContent = demoMults[multIndex]; multIndex=(multIndex+1)%demoMults.length; }, 900);
+}
+
+// random winners popup
+const winnerSamples = [
+  "💸 Brian (Nakuru) won Ksh 4,800",
+  "🏆 Mercy (072**) cashed out at 1.90×",
+  "🔥 Kevin (Nairobi) doubled at 2.00×",
+  "💰 Aisha (Mombasa) won Ksh 2,200",
+  "🎉 John (Kisumu) cashed out at 3.00×",
+  "✅ Peter (Eldoret) safe cashout at 1.85×"
+];
+function startPopups(){
+  showPopup(winnerSamples[Math.floor(Math.random()*winnerSamples.length)], 4000);
+  popupInterval = setInterval(()=>{ showPopup(winnerSamples[Math.floor(Math.random()*winnerSamples.length)], 4000); }, 7000);
+}
+
+// end session: lock UI
+function endSession(){
+  sessionActive = false;
+  clearInterval(multInterval);
+  clearInterval(popupInterval);
+  // hide signals and show overlay locked
+  signalsArea.style.display = 'none';
+  overlay.style.display = 'flex';
+  showPopup("🛑 Session ended. Link locked.");
+  // optional: blank multiplier
+  multiplierEl.textContent = "—";
+}
+
+// initial setup: show platform selection etc
+(function init(){
+  document.title = `Pro Tipsters - ${SESSION_LABEL} Signals`;
+  multNote.textContent = "Demo multiplier (looping)";
+})();
+</script>
+</body>
+</html>
